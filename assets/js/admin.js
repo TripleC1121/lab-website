@@ -7,6 +7,7 @@
   let remoteSha = null;      // 載入時 GitHub 上的 commit
   let dirty = false;
   let current = 'site';      // 目前開啟的區塊
+  let LOCAL = null;          // 由「本機預覽.command」開啟時，可直接存回電腦的 site 資料夾
 
   /* ================= 小工具 ================= */
   const $ = (s, el = document) => el.querySelector(s);
@@ -38,6 +39,11 @@
   }
   function updateStatus() {
     const n = Object.keys(pending).length;
+    if (LOCAL) {
+      const up = LOCAL.gitPending ? `　·　<b class="warn">site 資料夾有 ${LOCAL.gitPending} 個變更尚未上傳到 GitHub（雙擊「上傳到GitHub.command」）</b>` : '';
+      $('#status').innerHTML = `本機編輯模式（存到電腦的 site 資料夾）　·　${dirty ? `<b class="warn">有未儲存的修改${n ? `（含 ${n} 張新圖片）` : ''}</b>` : '<span class="ok">已儲存</span>'}${up}`;
+      return;
+    }
     const mode = ghReady() ? `GitHub：${ghConf().owner}/${ghConf().repo}` : '本機模式（未設定 GitHub）';
     $('#status').innerHTML = `${esc(mode)}　·　${dirty ? `<b class="warn">有未發佈的修改${n ? `（含 ${n} 張新圖片）` : ''}</b>` : '<span class="ok">已是最新</span>'}`;
   }
@@ -694,7 +700,26 @@
     return gh(`/repos/${g.owner}/${g.repo}/contents/${repoPath('content.json')}?ref=${remoteSha}`, { headers: { Accept: 'application/vnd.github.raw+json' } });
   }
 
+  async function saveLocal() {
+    const btn = $('#btn-publish'); btn.disabled = true; btn.textContent = '儲存中…';
+    try {
+      C.updated = new Date().toISOString().slice(0, 10);
+      const used = usedPaths();
+      const files = {}; Object.entries(pending).forEach(([p, d]) => { if (used.has(p)) files[p] = d; });
+      const res = await fetch('/__save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content: C, files }) });
+      const r = await res.json();
+      if (!r.ok) throw new Error(r.error || res.status);
+      LOCAL.gitPending = r.gitPending;
+      pending = {}; Lab.pending = pending; dirty = false;
+      saveDraft(); updateStatus(); open(current);
+      toast('✓ 已存到電腦的 site 資料夾。要更新線上網站，請雙擊「上傳到GitHub.command」。', 7000);
+    } catch (e) {
+      toast('儲存失敗：' + e.message, 8000);
+    } finally { btn.disabled = false; btn.textContent = '儲存到本機'; }
+  }
+
   async function publish() {
+    if (LOCAL) return saveLocal();
     if (!ghReady()) {
       const ok = await confirmBox('尚未設定 GitHub，無法直接發佈。<br>要改為「下載 content.json 與新圖片」，再手動上傳嗎？');
       if (ok) downloadAll(); else open('github');
@@ -757,7 +782,16 @@
     try { draft = JSON.parse(localStorage.getItem(Lab.DRAFT_KEY) || 'null'); } catch (e) {}
     let fresh;
     try {
-      fresh = ghReady() ? await loadRemote() : await (await fetch('content.json?v=' + Date.now(), { cache: 'no-store' })).json();
+      const r = await fetch('/__local', { cache: 'no-store' });
+      if (r.ok) { const j = await r.json(); if (j.ok) LOCAL = j; }
+    } catch (e) {}
+    if (LOCAL) {
+      $('#btn-publish').textContent = '儲存到本機';
+      $('#btn-publish').title = '把修改存回電腦的 site 資料夾';
+      $('#btn-revert').title = '放棄所有尚未儲存的修改';
+    }
+    try {
+      fresh = (ghReady() && !LOCAL) ? await loadRemote() : await (await fetch('content.json?v=' + Date.now(), { cache: 'no-store' })).json();
     } catch (e) {
       if (draft && draft.content) { fresh = null; toast('無法讀取網站最新內容（' + e.message + '），先使用這台電腦上的草稿。', 7000); }
       else { $('#editor').innerHTML = `<h2>載入失敗</h2><p>${esc(e.message)}</p><p>請用「本機預覽.command」開啟，或到「發佈設定」檢查 GitHub 設定。</p>`; S.github.render($('#editor')); return; }
