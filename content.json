@@ -102,13 +102,58 @@
       "hidden": false
     },
     {
+      "id": "smxclz49qkhc",
+      "img": "assets/img/slideshow/20261207014606-IMG_1423.jpg",
+      "caption": {
+        "zh": "2026 台灣國家新創獎",
+        "en": "2026 Taiwan National Innovation Award"
+      },
+      "hidden": false
+    },
+    {
+      "id": "smxcm3g3djpp",
+      "img": "assets/img/slideshow/20261207014946-DSCF8606.jpg",
+      "caption": {
+        "zh": "2026 碩士畢業典禮",
+        "en": ""
+      },
+      "hidden": false
+    },
+    {
+      "id": "smxcm4wg3diu",
+      "img": "assets/img/slideshow/20261207015038-IMG_6426.jpg",
+      "caption": {
+        "zh": "2026 ORS Conference",
+        "en": ""
+      },
+      "hidden": false
+    },
+    {
+      "id": "smxcm626uf8i",
+      "img": "assets/img/slideshow/20261207015216-IMG_3997.jpg",
+      "caption": {
+        "zh": "2025 實驗室聚餐",
+        "en": ""
+      },
+      "hidden": false
+    },
+    {
+      "id": "smxcm1r9nw9q",
+      "img": "assets/img/slideshow/20261207014835-IMG_8600.jpg",
+      "caption": {
+        "zh": "",
+        "en": ""
+      },
+      "hidden": false
+    },
+    {
       "id": "s2",
       "img": "assets/img/slideshow/Thank-you-YC-Chu_3.jpg",
       "caption": {
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s3",
@@ -117,7 +162,7 @@
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s4",
@@ -135,7 +180,7 @@
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s6",
@@ -162,7 +207,7 @@
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s9",
@@ -198,7 +243,7 @@
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s13",
