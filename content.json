@@ -96,7 +96,7 @@
       "id": "s1",
       "img": "assets/img/slideshow/biomech.jpg",
       "caption": {
-        "zh": "",
+        "zh": "BIOMECH",
         "en": ""
       },
       "hidden": false
@@ -141,7 +141,16 @@
       "id": "smxcm1r9nw9q",
       "img": "assets/img/slideshow/20261207014835-IMG_8600.jpg",
       "caption": {
-        "zh": "",
+        "zh": "2026 歡送老莫",
+        "en": ""
+      },
+      "hidden": false
+    },
+    {
+      "id": "smxcxneyregh",
+      "img": "assets/img/slideshow/20261207071429-IMG_4437.jpg",
+      "caption": {
+        "zh": "2025 教師節",
         "en": ""
       },
       "hidden": false
@@ -186,7 +195,7 @@
       "id": "s6",
       "img": "assets/img/slideshow/MOST記者會合照.jpg",
       "caption": {
-        "zh": "",
+        "zh": "MOST記者會",
         "en": ""
       },
       "hidden": false
@@ -195,7 +204,7 @@
       "id": "s7",
       "img": "assets/img/slideshow/2022TSfN_oral-blitz獎.jpg",
       "caption": {
-        "zh": "",
+        "zh": "2022TSfN-Oral-blitz獎",
         "en": ""
       },
       "hidden": false
@@ -213,7 +222,7 @@
       "id": "s9",
       "img": "assets/img/slideshow/2021WABCE.jpg",
       "caption": {
-        "zh": "",
+        "zh": "2021WABCE",
         "en": ""
       },
       "hidden": false
@@ -222,7 +231,7 @@
       "id": "s10",
       "img": "assets/img/slideshow/2020TSfN-oral-blitz獎.jpg",
       "caption": {
-        "zh": "",
+        "zh": "2020TSfN-Oral-blitz獎",
         "en": ""
       },
       "hidden": false
@@ -234,7 +243,7 @@
         "zh": "",
         "en": ""
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "s12",
@@ -249,7 +258,7 @@
       "id": "s13",
       "img": "assets/img/slideshow/9th-EACBME.png",
       "caption": {
-        "zh": "",
+        "zh": "9th-EACBME",
         "en": ""
       },
       "hidden": false
@@ -258,7 +267,7 @@
       "id": "s14",
       "img": "assets/img/slideshow/2015ORS.jpg",
       "caption": {
-        "zh": "",
+        "zh": "2015 ORS",
         "en": ""
       },
       "hidden": false
@@ -3344,55 +3353,6 @@
       },
       "people": [
         {
-          "id": "p83",
-          "name": {
-            "zh": "張家誌",
-            "en": "Chia-Chih Chang"
-          },
-          "email": "r13528019@ntu.edu.tw",
-          "photo": "assets/img/members/張家誌.jpg",
-          "note": {
-            "zh": "",
-            "en": ""
-          }
-        },
-        {
-          "id": "p84",
-          "name": {
-            "zh": "洪浩瑋",
-            "en": "Hao-Wei Hung"
-          },
-          "email": "r13528020@ntu.edu.tw",
-          "photo": "assets/img/members/洪浩瑋.jpg"
-        },
-        {
-          "id": "p85",
-          "name": {
-            "zh": "張芷蘋",
-            "en": "Chih-Ping Chang"
-          },
-          "email": "r13528021@ntu.edu.tw",
-          "photo": "assets/img/members/張芷蘋.jpg"
-        },
-        {
-          "id": "p86",
-          "name": {
-            "zh": "黃浩瑋",
-            "en": "Hao-Wei Haung"
-          },
-          "email": "r13528056@ntu.edu.tw",
-          "photo": "assets/img/members/黃浩瑋.jpg"
-        },
-        {
-          "id": "p87",
-          "name": {
-            "zh": "劉倩嘉",
-            "en": "Qian-Jia Lau"
-          },
-          "email": "r12528071@ntu.edu.tw",
-          "photo": "assets/img/members/劉倩嘉.jpg"
-        },
-        {
           "id": "p88",
           "name": {
             "zh": "林立芹",
@@ -3436,46 +3396,66 @@
           "id": "p92",
           "name": {
             "zh": "林思妤",
-            "en": ""
+            "en": "Szu Yu Lin"
           },
           "email": "r15528023@ntu.edu.tw",
-          "photo": "assets/img/members/r15528023.jpg"
+          "photo": "assets/img/members/r15528023.jpg",
+          "note": {
+            "zh": "",
+            "en": ""
+          }
         },
         {
           "id": "p93",
           "name": {
             "zh": "江若禎",
-            "en": ""
+            "en": "Jo Chen Chiang"
           },
           "email": "r15528011@ntu.edu.tw",
-          "photo": "assets/img/members/r15528011.jpg"
+          "photo": "assets/img/members/r15528011.jpg",
+          "note": {
+            "zh": "",
+            "en": ""
+          }
         },
         {
           "id": "p94",
           "name": {
             "zh": "洪臻",
-            "en": ""
+            "en": "Jhen Hong"
           },
           "email": "r15528022@ntu.edu.tw",
-          "photo": "assets/img/members/r15528022.jpg"
+          "photo": "assets/img/members/r15528022.jpg",
+          "note": {
+            "zh": "",
+            "en": ""
+          }
         },
         {
           "id": "p95",
           "name": {
             "zh": "簡緯全",
-            "en": ""
+            "en": "Wei Chuan Chien"
           },
           "email": "r15528019@ntu.edu.tw",
-          "photo": "assets/img/members/r15528019.jpg"
+          "photo": "assets/img/members/r15528019.jpg",
+          "note": {
+            "zh": "",
+            "en": ""
+          }
         },
         {
           "id": "p96",
           "name": {
             "zh": "邱佳昊",
-            "en": ""
+            "en": "Jonathan Khoo Kah Hao"
           },
           "email": "r15528064@ntu.edu.tw",
-          "photo": "assets/img/members/r15528064.jpg"
+          "photo": "assets/img/members/r15528064.jpg",
+          "note": {
+            "zh": "",
+            "en": ""
+          }
         }
       ]
     }
@@ -3667,15 +3647,80 @@
       },
       "people": [
         {
+          "id": "amxcxavxhenr",
+          "year": "113",
+          "name": {
+            "zh": "張家誌",
+            "en": "Chia-Chih Chang"
+          },
+          "thesis": {
+            "zh": "促進骨癒合之水熱合成壓電 BaTiO3 塗層技術開發",
+            "en": "Development of Hydrothermal Piezoelectric BaTiO3 Coating Technology for Promoting Bone Healing"
+          },
+          "email": "georgechang1121@gmail.com"
+        },
+        {
+          "id": "amxcxd28xbh8",
+          "year": "113",
+          "name": {
+            "zh": "黃浩瑋",
+            "en": "Hao-Wei Haung"
+          },
+          "thesis": {
+            "zh": "探討超音波介導壓電刺激下神經細胞之活化響應",
+            "en": "Investigating Neural Activation via Ultrasound-Mediated Piezoelectric Stimulation"
+          },
+          "email": "r13528056@ntu.edu.tw"
+        },
+        {
+          "id": "amxcxcdwyaz3",
+          "year": "113",
+          "name": {
+            "zh": "張芷蘋",
+            "en": "Chih-Ping Chang"
+          },
+          "thesis": {
+            "zh": "微型超音波刀開發及其在軟組織切割能力之評估",
+            "en": "Development of a Miniature Ultrasonic Scalpel and Application of Soft Tissue Dissection"
+          },
+          "email": "apple.chang0326@gmail.com"
+        },
+        {
+          "id": "amxcxbewe6rj",
+          "year": "113",
+          "name": {
+            "zh": "洪浩瑋",
+            "en": "Hao-Wei Hung"
+          },
+          "thesis": {
+            "zh": "穿顱低強度超音波能量衰減特性分析與穿戴式刺激裝置之開發與驗證",
+            "en": "Analysis of Transcranial Low-Intensity Ultrasound Energy Attenuation Characteristics and Development of a Wearable Stimulation Device"
+          },
+          "email": "r13528020@ntu.edu.tw"
+        },
+        {
+          "id": "amxcxdtgiag4",
+          "year": "112",
+          "name": {
+            "zh": "劉倩嘉",
+            "en": "Qian-Jia Lau"
+          },
+          "thesis": {
+            "zh": "低強度超音波作為酸敏感離子通道一型對膠淋巴系統功能的調節因子",
+            "en": "Low Intensity Ultrasound as A Modulator of ASIC1a on Glymphatic System"
+          },
+          "email": "r12528071@ntu.edu.tw"
+        },
+        {
           "id": "a110",
           "year": "112",
           "name": {
             "zh": "簡于涵",
-            "en": ""
+            "en": "Yu-Han Chien"
           },
           "thesis": {
             "zh": "探討低強度超音波對神經膠質細胞及心律對腦脊隨液滲透率的影響",
-            "en": ""
+            "en": "Investigation of Heart Rate on CSF Influx"
           },
           "email": "r12528021@ntu.edu.tw"
         },
@@ -3684,11 +3729,11 @@
           "year": "112",
           "name": {
             "zh": "陳維貞",
-            "en": ""
+            "en": "Wei-Chen Chen"
           },
           "thesis": {
             "zh": "超音波介導的壓電刺激對軟骨細胞外基質及軟骨組織修復之影響",
-            "en": ""
+            "en": "The Effects of Ultrasound-Mediated Piezoelectric Stimulation on Cartilage Extracellular Matrix and Tissue Repair"
           },
           "email": "r12528032@ntu.edu.tw"
         },
@@ -3697,11 +3742,11 @@
           "year": "112",
           "name": {
             "zh": "陳冠蓁",
-            "en": ""
+            "en": "Guan-Jen Chen"
           },
           "thesis": {
             "zh": "硬式PZT與軟式PVDF壓電探頭對退化椎間盤細胞外基質與發炎反應之影響",
-            "en": ""
+            "en": "Effects of Rigid PZT and Flexible PVDF Piezoelectric Probes on Extracellular Matrix and Inflammatory Response in Degenerated Intervertebral Discs"
           },
           "email": "r12528043@ntu.edu.tw"
         },
@@ -3710,11 +3755,11 @@
           "year": "112",
           "name": {
             "zh": "宋瑾瑜",
-            "en": ""
+            "en": "Chin-Yu Sung"
           },
           "thesis": {
             "zh": "增進骨生長之壓電薄膜開發與應用",
-            "en": ""
+            "en": "Development and Application of Piezoelectric Thin Films for Enhancing Bone Growth"
           },
           "email": "r12528047@ntu.edu.tw"
         },
@@ -3723,11 +3768,11 @@
           "year": "112",
           "name": {
             "zh": "郭博丞",
-            "en": ""
+            "en": "Po-Cheng Kuo"
           },
           "thesis": {
             "zh": "底能量超音波刺激力學模組與神經細胞離子通道之相關性研究",
-            "en": ""
+            "en": "Interaction between Low-Intensity Ultrasound Stimulation Pattern and Neuronal Cell Ion Channels"
           },
           "email": "r12528059@ntu.edu.tw"
         },
@@ -3736,11 +3781,11 @@
           "year": "111",
           "name": {
             "zh": "卓躍",
-            "en": ""
+            "en": "Yue Chuo"
           },
           "thesis": {
             "zh": "適用於生物實驗之超音波刺激裝置設計與應用",
-            "en": ""
+            "en": "Design and application of ultrasonic stimulation devices for biological experiments"
           },
           "email": "r11528019@ntu.edu.tw"
         },
@@ -3749,11 +3794,11 @@
           "year": "111",
           "name": {
             "zh": "戴薇庭",
-            "en": ""
+            "en": "Wei-Ting Tai"
           },
           "thesis": {
             "zh": "椎間盤髓核細胞退化的力學模型與治療可行性探討",
-            "en": ""
+            "en": "Mechanical Model and Therapeutic Feasibility Study of Nucleus Pulposus Degeneration"
           },
           "email": "r11528022@ntu.edu.tw"
         },
@@ -3762,11 +3807,11 @@
           "year": "111",
           "name": {
             "zh": "林子平",
-            "en": ""
+            "en": "Zi-Ping Lin"
           },
           "thesis": {
             "zh": "壓電刺激對軟骨組織及軟骨細胞極性的影響",
-            "en": ""
+            "en": "Effects of Piezoelectric Stimulation on Articular Cartilage and Chondrocyte Cell Polarity"
           },
           "email": "r11528023@ntu.edu.tw"
         },
@@ -3775,11 +3820,11 @@
           "year": "111",
           "name": {
             "zh": "薛尚怡",
-            "en": ""
+            "en": "Shang-Yi Hsueh"
           },
           "thesis": {
             "zh": "耳蝸核與海馬迴的神經細胞對低強度超音波之反應",
-            "en": ""
+            "en": "The Response of Neurons in Cochlear Nucleus and Hippocampus under the Low-Intensity Ultrasound Stimulation"
           },
           "email": "r11528038@ntu.edu.tw"
         },
@@ -3788,11 +3833,11 @@
           "year": "111",
           "name": {
             "zh": "伍皓萱",
-            "en": ""
+            "en": "Hao-Hsuan Wu"
           },
           "thesis": {
             "zh": "壓電刺激在骨科植入物上的影響",
-            "en": ""
+            "en": "Effect of Piezoelectric Implant on Bone Healing"
           },
           "email": "r11528049@ntu.edu.tw"
         },
