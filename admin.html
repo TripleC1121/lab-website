@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>網站後台 - 生物力學實驗室</title>
+  <link rel="icon" href="assets/img/site/logo.png">
+  <link rel="stylesheet" href="assets/css/admin.css?v=20261207">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="assets/img/site/logo.png" alt=""><span>網站後台</span></div>
+    <div id="status" class="status">載入中…</div>
+    <div class="actions">
+      <button id="btn-preview" class="ghost" title="在新分頁預覽目前草稿">預覽</button>
+      <button id="btn-download" class="ghost" title="下載 content.json 備份">下載備份</button>
+      <button id="btn-revert" class="ghost danger-text" title="放棄所有尚未發佈的修改">放棄修改</button>
+      <button id="btn-publish" class="primary">發佈到網站</button>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="sidenav" class="sidenav"></nav>
+    <main id="editor" class="editor"></main>
+  </div>
+
+  <dialog id="dlg">
+    <form method="dialog">
+      <h3 id="dlg-title"></h3>
+      <div id="dlg-body"></div>
+      <menu><button value="cancel" class="ghost">取消</button><button value="ok" id="dlg-ok" class="primary">確定</button></menu>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="assets/js/common.js?v=20261207"></script>
+  <script src="assets/js/admin.js?v=20261207"></script>
+</body>
+</html>
